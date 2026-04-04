@@ -42,6 +42,12 @@ Thoughts on technology, life, and everything in between.
     <span class="read-poem-link">Read poem →</span>
   </div>
 
+  <div class="project-card poem-preview-card" onclick="openPoem('9k-miles')">
+    <h3 class="poem-card-title">Nine Thousand Miles</h3>
+    <p>Armed with a dream, deep in me sown<br>Nine thousand miles away from home I had flown;<br>Met many new people...</p>
+    <span class="read-poem-link">Read poem →</span>
+  </div>
+
 </div>
 
 <!-- Poem Modal -->
@@ -98,7 +104,6 @@ Pushing the limits of what we can withstand.
 
 Shore is found by those who dare,
 Who draft new routes with grit and care.
-
 Twinkling stars, they shine so bright,
 The core's ablaze though out of sight.
 
@@ -114,6 +119,28 @@ But by the joys that your fate kissed.
 
 We win some, we lose some — so do they all say,
 Live for what is, and worry not for what may!`
+  },
+  '9k-miles': {
+    title: 'Nine Thousand Miles',
+    text: `Armed with a dream, deep in me sown
+Nine thousand miles away from home I had flown;
+Met many new people who are now my friends,
+Awaiting new adventures at our lives’ bends.
+
+Uncertainty lingered, what lay beyond?
+Support from each other, our magic wand!
+Through trials by fire, tests we would ace;
+And miraculously at last, things fell in place!
+
+Together we learned, in harmony we'd strive
+In this distant land, where our souls come alive;
+A tapestry of cultures, a rainbow of faces
+Our differences celebrated in these serene spaces.
+
+Time passes swiftly, yet we remain steadfast
+For these moments we share, are treasures unsurpassed;
+Upon the new horizons, our dreams interlace
+Writing our stories, in this foreign place.`
   }
 };
 
