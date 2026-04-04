@@ -10,74 +10,17 @@ Thoughts on technology, life, and everything in between.
 
 <p class="section-desc">Ideas and insights from my LinkedIn — on AI, data, and the future of tech.</p>
 
-<div class="bubble-grid">
+<div class="project-grid">
 
-  <details class="bubble">
-    <summary>Agentic Memory</summary>
-    <div class="post-content">
-      <p>As we live in the hype of 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜, understanding memory types is crucial for robust agents. Here is what I have uncovered so far:</p>
+  <div class="project-card">
+    <h3><a href="https://www.linkedin.com/posts/swarnabharoy_agenticai-aimemory-selfimprovingsystems-activity-7337294858056859649-ExpY" target="_blank">Agentic Memory ↗</a></h3>
+    <p>A breakdown of memory types in agentic AI systems — from Semantic and Episodic to emerging Prospective and Meta-Memory — and how they interconnect to enable self-improving, context-aware agents.</p>
+  </div>
 
-      <p><strong>Foundational Memories</strong></p>
-      <p>✅ <strong>Semantic:</strong> Long-term knowledge (facts/relationships) storage (vectorDBs/knowledge graphs). Uses <em>collections</em> (discrete records) or <em>profiles</em> (compressed user schemas) and implements <em>eager memory</em> search to pre-fetch context.</p>
-      <p>✅ <strong>Procedural:</strong> Encodes rules/behaviors (e.g., prompt-optimized instructions). Updates via feedback loops to refine how agents act.</p>
-      <p>✅ <strong>Episodic:</strong> Stores past experiences (trajectories + outcomes) as few-shot examples. Retrieved semantically to guide responses.</p>
-
-      <p><strong>Specialized Memories</strong></p>
-      <p>✅ <strong>Sensory:</strong> Buffers raw perceptual data (audio/images) for real-time processing.<br>
-      ✅ <strong>Working:</strong> Maintains transient task context during complex reasoning.<br>
-      ✅ <strong>Collective:</strong> Syncs knowledge across multi-agent networks.<br>
-      ✅ <strong>Emotional:</strong> Adapts interaction styles using sentiment analysis.</p>
-
-      <p>These memories interconnect dynamically: Sensory feeds Episodic; Working informs Procedural decisions; Collective enriches Semantic; Emotional conditions Procedural responses.</p>
-
-      <p>We can think of them as:<br>
-      - <em>Low-level (Sensory/Working):</em> Handles real-time streams.<br>
-      - <em>Mid-level (Episodic/Emotional):</em> Contextualizes experiences.<br>
-      - <em>High-level (Semantic/Procedural/Collective):</em> Drives strategy.</p>
-
-      <p>As we uncover more use cases for agents, some other types of memory have emerged:</p>
-      <p>✅ <strong>Prospective:</strong> Event/time-triggered future actions (e.g., "alert at 3 PM").<br>
-      ✅ <strong>Meta-Memory:</strong> Tracks memory confidence/source/freshness for self-correction.<br>
-      ✅ <strong>Spatial:</strong> 3D environment mapping for embodied agents (SLAM/NeRFs).</p>
-
-      <p><strong>Example — customer service agent at a hospital:</strong><br>
-      ▶️ Sensory: Process voice tone &nbsp;|&nbsp; ▶️ Working: Track conversation state<br>
-      ▶️ Episodic: Recall similar cases &nbsp;|&nbsp; ▶️ Procedural: Apply company policies<br>
-      ▶️ Semantic: Query product databases &nbsp;|&nbsp; ▶️ Collective: Sync solutions with team agents<br>
-      ▶️ Prospective: Triggers medication alerts &nbsp;|&nbsp; ▶️ Semantic: Queries patient records<br>
-      ▶️ Meta: Validates data freshness ("Allergy updated 2hr ago → high confidence")<br>
-      ▶️ Emotional: Adjust empathy based on sentiment analysis</p>
-
-      <p>This unified framework enables agents to:<br>
-      ✔️ Ground responses in real-time &amp; historical data<br>
-      ✔️ Continuously self-improve (Procedural/Meta)<br>
-      ✔️ Collaborate at scale (Collective)<br>
-      ✔️ Anticipate needs (Prospective/Spatial)<br>
-      ✔️ Adapt emotionally (Emotional)</p>
-
-      <p>The future of intelligent, self-improving agents is being written now, and exploring how agents remember, learn, and evolve has been eye-opening.</p>
-
-      <a href="https://www.linkedin.com/posts/swarnabharoy_agenticai-aimemory-selfimprovingsystems-activity-7337294858056859649-ExpY" class="post-link" target="_blank">View on LinkedIn ↗</a>
-    </div>
-  </details>
-
-  <details class="bubble">
-    <summary>Model Context Protocol</summary>
-    <div class="post-content">
-      <p>Recently, I came across a paper that provides a comprehensive overview of the 𝗠𝗼𝗱𝗲𝗹 𝗖𝗼𝗻𝘁𝗲𝘅𝘁 𝗣𝗿𝗼𝘁𝗼𝗰𝗼𝗹.</p>
-
-      <p><strong>tl;dr</strong></p>
-      <p>👉 MCP is an <em>open-source standard</em> used to connect models to tools, data, and resources.</p>
-      <p>👉 Previous approaches — <em>manual API wiring</em>, <em>plugin interfaces</em>, and <em>agent frameworks</em> — were often fragmented, complex, and difficult to scale. MCP enables more autonomous and intelligent agent workflows.</p>
-      <p>👉 The MCP architecture: the <em>MCP host</em> (execution environment) has 1+ <em>MCP client(s)</em> (mediates communication between host and servers). The host connects to <em>MCP server(s)</em> (access to resources) via the <em>transport layer</em>.</p>
-      <p>👉 The MCP server lifecycle: <em>Creation</em> (server registration, installer deployment, code integrity verification), <em>Operation</em> (tool execution, slash command handling, sandboxed security enforcement), <em>Update</em> (authorization checks, version control, deprecation of outdated versions to mitigate risks).</p>
-      <p>👉 The authors cover MCP's adoption across a wide domain of products and use cases, the collaborative MCP server ecosystem, and the various tools and SDKs available.</p>
-      <p>👉 <strong>Security &amp; privacy risks:</strong> During creation — registration of servers with similar names, distribution of malicious installers, embedding of hidden code. During operation — conflicting tool names/commands, attackers breaking out of isolated execution environments. During update — old privileges remaining active, users re-deploying vulnerable older versions, and unintended changes accumulating in server configurations.</p>
-      <p>👉 The lack of centralized security oversight, authentication gaps, difficulties in debugging and monitoring, and complexities in managing multi-step workflows across systems are some of the key challenges to be addressed.</p>
-
-      <a href="https://www.linkedin.com/posts/swarnabharoy_aiagents-mcp-llmtooluse-activity-7338401423853858816-vy2f" class="post-link" target="_blank">View on LinkedIn ↗</a>
-    </div>
-  </details>
+  <div class="project-card">
+    <h3><a href="https://www.linkedin.com/posts/swarnabharoy_aiagents-mcp-llmtooluse-activity-7338401423853858816-vy2f" target="_blank">Model Context Protocol ↗</a></h3>
+    <p>An overview of MCP, the open-source standard connecting LLMs to tools and data. Covers its architecture, server lifecycle, adoption landscape, and the security risks that come with rapid growth.</p>
+  </div>
 
 </div>
 
@@ -85,14 +28,38 @@ Thoughts on technology, life, and everything in between.
 
 <p class="section-desc">Poetry — written in quiet moments between the noise.</p>
 
-<div class="bubble-grid">
+<div class="project-grid">
 
-  <details class="bubble poem-bubble">
-    <summary>Dreamer</summary>
-    <div class="poem-content">
-      <div class="poem-byline">By Swarnabha Roy</div>
-      <div class="poem-divider"></div>
-      <pre class="poem-text">Not every day such thoughts come to mind,
+  <div class="project-card poem-preview-card" onclick="openPoem('dreamer')">
+    <h3 class="poem-card-title">Dreamer</h3>
+    <p>Not every day such thoughts come to mind,<br>Yet sometimes, in moments sublime,<br>I yearn for freedom, freedom from the daily grind...</p>
+    <span class="read-poem-link">Read poem →</span>
+  </div>
+
+  <div class="project-card poem-preview-card" onclick="openPoem('win-some')">
+    <h3 class="poem-card-title">Win some, lose some</h3>
+    <p>With careful hands we chart our days,<br>Set our goals through time's maze,<br>The clock ticks on, we race, we grind...</p>
+    <span class="read-poem-link">Read poem →</span>
+  </div>
+
+</div>
+
+<!-- Poem Modal -->
+<div id="poem-modal" class="poem-modal" onclick="closePoemModal(event)">
+  <div class="poem-modal-inner">
+    <button class="poem-modal-close" onclick="closePoemModal()">✕</button>
+    <h2 id="poem-modal-title" class="poem-modal-title"></h2>
+    <div class="poem-byline">By Swarnabha Roy</div>
+    <div class="poem-divider"></div>
+    <pre id="poem-modal-text" class="poem-text"></pre>
+  </div>
+</div>
+
+<script>
+const poems = {
+  'dreamer': {
+    title: 'Dreamer',
+    text: `Not every day such thoughts come to mind,
 
 Yet sometimes, in moments sublime,
 I yearn for freedom, freedom from the daily grind.
@@ -115,16 +82,11 @@ Seeking rare treasures, a luminescent pearl.
 Amidst chaos, simple joys light the way,
 While in their flurry, the dark shadows play;
 Life's bouquet, diverse blooms in one vase,
-Smiling through it all, cherishing each phase!</pre>
-    </div>
-  </details>
-
-  <details class="bubble poem-bubble">
-    <summary>Win some, lose some</summary>
-    <div class="poem-content">
-      <div class="poem-byline">By Swarnabha Roy</div>
-      <div class="poem-divider"></div>
-      <pre class="poem-text">With careful hands we chart our days,
+Smiling through it all, cherishing each phase!`
+  },
+  'win-some': {
+    title: 'Win some, lose some',
+    text: `With careful hands we chart our days,
 Set our goals through time's maze,
 The clock ticks on, we race, we grind,
 Chasing our dreams until the top we find.
@@ -151,8 +113,28 @@ Measure not life by what's missed,
 But by the joys that your fate kissed.
 
 We win some, we lose some — so do they all say,
-Live for what is, and worry not for what may!</pre>
-    </div>
-  </details>
+Live for what is, and worry not for what may!`
+  }
+};
 
-</div>
+function openPoem(key) {
+  const poem = poems[key];
+  document.getElementById('poem-modal-title').textContent = poem.title;
+  document.getElementById('poem-modal-text').textContent = poem.text;
+  const modal = document.getElementById('poem-modal');
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closePoemModal(event) {
+  const modal = document.getElementById('poem-modal');
+  if (!event || event.target === modal || event.target.classList.contains('poem-modal-close')) {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+}
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closePoemModal();
+});
+</script>

@@ -560,6 +560,143 @@ main {
   border-color: rgba(99,179,237,0.3);
 }
 
+/* ===== SWARN SPEAKS ===== */
+.section-desc {
+  color: var(--text-muted);
+  font-size: 0.925rem;
+  margin-top: -0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Poem preview cards */
+.poem-preview-card {
+  cursor: pointer;
+  user-select: none;
+}
+.poem-preview-card:hover { border-color: rgba(159,122,234,0.4); }
+.poem-preview-card:hover::before { opacity: 1; background: var(--gradient); }
+
+.poem-card-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.read-poem-link {
+  display: inline-block;
+  margin-top: 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent2);
+  letter-spacing: 0.02em;
+  transition: color 0.2s;
+}
+.poem-preview-card:hover .read-poem-link { color: var(--accent); }
+
+/* Poem modal */
+.poem-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 9, 26, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+.poem-modal.open {
+  opacity: 1;
+  pointer-events: all;
+}
+.poem-modal-inner {
+  background: var(--bg-card);
+  border: 1px solid rgba(159,122,234,0.25);
+  border-radius: 16px;
+  padding: 2.5rem 3rem;
+  max-width: 580px;
+  width: 100%;
+  max-height: 82vh;
+  overflow-y: auto;
+  position: relative;
+  text-align: center;
+  transform: translateY(22px);
+  transition: transform 0.25s;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+}
+.poem-modal.open .poem-modal-inner { transform: translateY(0); }
+
+.poem-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.1rem;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+  line-height: 1;
+}
+.poem-modal-close:hover { color: var(--text); background: rgba(255,255,255,0.06); }
+
+.poem-modal-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.7rem;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.4rem;
+}
+
+.poem-byline {
+  font-size: 0.75rem;
+  color: var(--accent2);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-family: var(--font-body);
+}
+
+.poem-divider {
+  width: 36px;
+  height: 2px;
+  background: var(--gradient);
+  border-radius: 1px;
+  margin: 1rem auto 1.5rem;
+}
+
+.poem-text {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.975rem;
+  line-height: 2.1;
+  color: var(--text);
+  white-space: pre-wrap;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0;
+  font-weight: 400;
+  max-width: 480px;
+  margin: 0 auto;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .poem-modal-inner { padding: 2rem 1.5rem; }
+  .poem-modal-title { font-size: 1.4rem; }
+}
+
 /* ===== FOOTER ===== */
 .site-footer {
   position: relative;
