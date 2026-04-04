@@ -1,55 +1,108 @@
 ---
-layout: default
+layout: page
 title: About Me
 permalink: /about-me/
 ---
 
-I am always on the lookout for exciting opportunities to contribute to innovative projects and tackle challenges across diverse fields. If you have a role for me or are seeking a dedicated collaborator with an insatiable thirst for knowledge and a passion for building a smarter, better world, please reach out. Together, we can create a data-driven future that's both thrilling and impactful!
+I'm always on the lookout for exciting opportunities to contribute to innovative projects and tackle challenges across diverse fields. If you have a role or are seeking a dedicated collaborator with a passion for building a smarter, better world — let's connect.
 
 ## Experience
 
-- **Data Scientist** at Elutions Inc - June 2023 - Present
-- **Graduate Research Assistant** at University of Florida - July 2022 - May 2023
-<!-- Add more experiences as needed -->
+<ul class="timeline">
+  <li class="timeline-item">
+    <div class="timeline-date">June 2023 – Present</div>
+    <div class="timeline-title">Data Scientist</div>
+    <div class="timeline-subtitle">Elutions Inc</div>
+  </li>
+  <li class="timeline-item">
+    <div class="timeline-date">July 2022 – May 2023</div>
+    <div class="timeline-title">Graduate Research Assistant</div>
+    <div class="timeline-subtitle">University of Florida</div>
+  </li>
+</ul>
 
 ## Education
 
-- **MS** in Computer Science from University of Florida, FL, USA - August 2021 - May 2023
-- **BTech** in Computer Science & Engineering from Maulana Abul Kalam Azad University of Technology, WB, IND - August 2017 - July 2021
-<!-- Add more education details as needed -->
+<ul class="timeline">
+  <li class="timeline-item">
+    <div class="timeline-date">Aug 2021 – May 2023</div>
+    <div class="timeline-title">M.S. in Computer Science</div>
+    <div class="timeline-subtitle">University of Florida, FL, USA</div>
+  </li>
+  <li class="timeline-item">
+    <div class="timeline-date">Aug 2017 – July 2021</div>
+    <div class="timeline-title">B.Tech. in Computer Science &amp; Engineering</div>
+    <div class="timeline-subtitle">Maulana Abul Kalam Azad University of Technology, WB, India</div>
+  </li>
+</ul>
 
 ## Areas of Interest
 
-Applied and Trustowrthy Machine Learning, Differential Privacy, Multimodal Learning, Data Science, Statistical Analysis, Software Engineering
-<!-- Add more skills as needed -->
+<div class="tag-group">
+  <span class="tag">Applied Machine Learning</span>
+  <span class="tag">Trustworthy AI</span>
+  <span class="tag">Differential Privacy</span>
+  <span class="tag">Multimodal Learning</span>
+  <span class="tag purple">Data Science</span>
+  <span class="tag purple">Statistical Analysis</span>
+  <span class="tag purple">Software Engineering</span>
+</div>
 
 ## Skills
 
-- **Languages**: Python, Java, C++, SQL
-- **Tools**: GCP, AWS, Git, PowerBI, Tableau, Hadoop, Spark, Docker, MLflow, ZenML
-<!-- Add more skills as needed -->
+**Languages**
+<div class="tag-group">
+  <span class="tag">Python</span>
+  <span class="tag">SQL</span>
+  <span class="tag">Java</span>
+  <span class="tag">C++</span>
+</div>
 
-## Awards and Achievements
+**Cloud & Infrastructure**
+<div class="tag-group">
+  <span class="tag purple">GCP</span>
+  <span class="tag purple">AWS</span>
+  <span class="tag purple">Docker</span>
+  <span class="tag purple">Hadoop</span>
+  <span class="tag purple">Spark</span>
+</div>
 
-- Herbert Wertheim College of Engineering Achievement Award Scholarship - 2021,2022
-- Director's Choice Award for Best Student Contribution - 2021
-<!-- Add more awards as needed -->
+**ML & Data Tools**
+<div class="tag-group">
+  <span class="tag green">MLflow</span>
+  <span class="tag green">ZenML</span>
+  <span class="tag green">PowerBI</span>
+  <span class="tag green">Tableau</span>
+  <span class="tag green">Git</span>
+</div>
+
+## Awards & Achievements
+
+<ul class="award-list">
+  <li>Herbert Wertheim College of Engineering Achievement Award Scholarship — 2021, 2022</li>
+  <li>Director's Choice Award for Best Student Contribution — 2021</li>
+  <li>Selected for Google Research India AI Summer School (Computer Vision & Machine Perception Track) — 2020</li>
+</ul>
 
 ## Projects
 
-- **[Stock Market Prediction using Tweet Sentiment Analysis](https://drive.google.com/file/d/1mxvaPBi2B3Paa5V7zYRPUKxyobDqsJWz/view)**
-<!-- - **Skills/Tools Used**: Skill 1, Tool 2, etc. -->
-
-Built a sentiment analysis model (VADER) to extract meaningful features from the tweet data. Predicted closing price of stocks taking into account tweet sentiments in addition to analyzing previous trends.
-
-- **[Can Machine Unlearning protect Membership Privacy?](https://drive.google.com/file/d/1hzSzECo8OVPmuPr7eULXIzg80e-QhenG/view)**
-<!-- - **Skills/Tools Used**: Skill 1, Tool 2, etc. -->
-
-Devised and deployed an image classification model, and applied machine unlearning using SISA. Validated how Posterior MIA reduces attack accuracy from 85% to 52% with an advantage of 0.05.
-
-<!-- Add more projects as needed -->
-
-<!-- ## Publications
-- **Publication 1**: Description of the publication
-- **Publication 2**: Description of the publication -->
-<!-- Add more publications as needed -->
+<div class="project-grid">
+  <div class="project-card">
+    <h3><a href="https://drive.google.com/file/d/1mxvaPBi2B3Paa5V7zYRPUKxyobDqsJWz/view" target="_blank">Stock Market Prediction via Tweet Sentiment ↗</a></h3>
+    <p>Built a sentiment analysis model using VADER to extract features from tweet data. Predicted closing stock prices by combining tweet sentiment signals with historical trend analysis.</p>
+    <div class="tag-group" style="margin-top:0.75rem">
+      <span class="tag">Python</span>
+      <span class="tag">NLP</span>
+      <span class="tag purple">VADER</span>
+    </div>
+  </div>
+  <div class="project-card">
+    <h3><a href="https://drive.google.com/file/d/1hzSzECo8OVPmuPr7eULXIzg80e-QhenG/view" target="_blank">Can Machine Unlearning Protect Membership Privacy? ↗</a></h3>
+    <p>Devised and deployed an image classification model with machine unlearning via SISA. Demonstrated that Posterior MIA reduces membership inference attack accuracy from 85% to 52%.</p>
+    <div class="tag-group" style="margin-top:0.75rem">
+      <span class="tag">Python</span>
+      <span class="tag">Deep Learning</span>
+      <span class="tag purple">Privacy ML</span>
+    </div>
+  </div>
+</div>

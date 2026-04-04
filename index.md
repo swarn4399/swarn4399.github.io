@@ -2,16 +2,6 @@
 layout: home
 ---
 
-<link rel="stylesheet" href="/assets/css/styles.css">
+An enthusiastic Data Scientist with a passion for machine learning, trustworthy AI, and building data-driven solutions. Currently at Elutions Inc, turning complex data into real-world impact.
 
-![My Picture](profile.jpg){: .profile-picture }
-
-Hello! I am Swarnabha, an enthusiastic Data Scientist and developer with a passion for problem-solving and a deep love for computer science and engineering. My journey in data science has been a thrilling adventure, where I solve complex problems and uncover insights, creating impactful, data-driven solutions.
-
-I find solace in music; I play the electronic keyboard and enjoy creating music that resonates with the soul. When not immersed in data or music, you'll find me playing table tennis, reading, exploring new restaurants, or traveling.
-
-
-
-
-
-
+Outside of work, I play the electronic keyboard, compete in table tennis, and love exploring new cities and restaurants.
