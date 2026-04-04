@@ -4,7 +4,7 @@ title: About Me
 permalink: /about-me/
 ---
 
-I'm always on the lookout for exciting opportunities to contribute to innovative projects and tackle challenges across diverse fields. If you have a role or are seeking a dedicated collaborator with a passion for building a smarter, better world — let's connect.
+I'm always on the lookout for exciting opportunities to contribute on innovative projects and tackle challenges across diverse fields. If you have a role or are seeking a dedicated collaborator with a passion for building a smarter, better world — let's connect.
 
 ## Experience
 
