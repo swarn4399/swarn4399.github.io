@@ -50,30 +50,46 @@ I'm always on the lookout for exciting opportunities to contribute on innovative
 
 ## Skills
 
-**Languages**
+**Languages & Data**
 <div class="tag-group">
   <span class="tag">Python</span>
   <span class="tag">SQL</span>
-  <span class="tag">Java</span>
-  <span class="tag">C++</span>
+  <span class="tag">PySpark</span>
+  <span class="tag">pandas</span>
+  <span class="tag">scikit-learn</span>
+  <span class="tag">PyTorch</span>
+  <span class="tag">Plotly</span>
+  <span class="tag">Streamlit</span>
 </div>
 
-**Cloud & Infrastructure**
+**Modeling & Statistics**
 <div class="tag-group">
-  <span class="tag purple">GCP</span>
-  <span class="tag purple">AWS</span>
-  <span class="tag purple">Docker</span>
-  <span class="tag purple">Hadoop</span>
-  <span class="tag purple">Spark</span>
+  <span class="tag">Time-Series Forecasting</span>
+  <span class="tag">Anomaly Detection</span>
+  <span class="tag">Tree-Based Models</span>
+  <span class="tag">Constrained Optimization</span>
+  <span class="tag">Quasi-Experimental Methods</span>
 </div>
 
-**ML & Data Tools**
+**LLMs & GenAI**
 <div class="tag-group">
-  <span class="tag green">MLflow</span>
-  <span class="tag green">ZenML</span>
-  <span class="tag green">PowerBI</span>
-  <span class="tag green">Tableau</span>
-  <span class="tag green">Git</span>
+  <span class="tag">LangGraph</span>
+  <span class="tag">LangChain</span>
+  <span class="tag">RAG</span>
+  <span class="tag">Agentic Workflows</span>
+  <span class="tag">AI Evals</span>
+  <span class="tag">Hugging Face</span>
+  <span class="tag">vLLM</span>
+</div>
+
+**MLOps & Cloud**
+<div class="tag-group">
+  <span class="tag">Git</span>
+  <span class="tag">Docker</span>
+  <span class="tag">FastAPI</span>
+  <span class="tag">MLflow</span>
+  <span class="tag">ZenML</span>
+  <span class="tag">AWS</span>
 </div>
 
 ## Awards & Achievements

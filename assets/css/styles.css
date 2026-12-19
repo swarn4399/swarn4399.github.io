@@ -351,6 +351,10 @@ main {
   gap: 0.45rem;
   margin-top: 0.75rem;
 }
+/* Group title directly above a tag row (e.g. Skills) */
+.page-content > p + .tag-group { margin-top: 0.5rem; }
+.page-content > .tag-group + p { margin-top: 1.5rem; }
+
 .tag,
 .tag.purple,
 .tag.green {
