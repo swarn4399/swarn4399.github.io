@@ -4,7 +4,7 @@ title: About Me
 permalink: /about-me/
 ---
 
-I'm always on the lookout for exciting opportunities to contribute on innovative projects and tackle challenges across diverse fields. If you have a role or are seeking a dedicated collaborator with a passion for building a smarter, better world — let's connect.
+I'm always on the lookout for exciting opportunities to contribute on innovative projects and tackle challenges across diverse fields. If you have a role or are seeking a dedicated collaborator with a passion for building a smarter, better world, let's connect.
 
 ## Experience
 
@@ -79,9 +79,9 @@ I'm always on the lookout for exciting opportunities to contribute on innovative
 ## Awards & Achievements
 
 <ul class="award-list">
-  <li>Herbert Wertheim College of Engineering Achievement Award Scholarship — 2021, 2022</li>
-  <li>Director's Choice Award for Best Student Contribution — 2021</li>
-  <li>Selected for Google Research India AI Summer School (Computer Vision & Machine Perception Track) — 2020</li>
+  <li>Herbert Wertheim College of Engineering Achievement Award Scholarship (2021, 2022)</li>
+  <li>Director's Choice Award for Best Student Contribution (2021)</li>
+  <li>Selected for Google Research India AI Summer School (Computer Vision & Machine Perception Track) in 2020</li>
 </ul>
 
 ## Projects

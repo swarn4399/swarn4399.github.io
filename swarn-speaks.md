@@ -8,13 +8,13 @@ Thoughts on technology, life, and everything in between.
 
 ## Food for your Brain
 
-<p class="section-desc">Ideas and insights from my LinkedIn — on AI, data, and the future of tech.</p>
+<p class="section-desc">Ideas and insights from my LinkedIn on AI, data, and the future of tech.</p>
 
 <div class="project-grid">
 
   <div class="project-card">
     <h3><a href="https://www.linkedin.com/posts/swarnabharoy_agenticai-aimemory-selfimprovingsystems-activity-7337294858056859649-ExpY" target="_blank">Agentic Memory ↗</a></h3>
-    <p>A breakdown of memory types in agentic AI systems — from Semantic and Episodic to emerging Prospective and Meta-Memory — and how they interconnect to enable self-improving, context-aware agents.</p>
+    <p>A breakdown of memory types in agentic AI systems, from Semantic and Episodic to emerging Prospective and Meta-Memory, and how they interconnect to enable self-improving, context-aware agents.</p>
   </div>
 
   <div class="project-card">
@@ -26,7 +26,7 @@ Thoughts on technology, life, and everything in between.
 
 ## Food for your Heart
 
-<p class="section-desc">Poetry — written in quiet moments between the noise.</p>
+<p class="section-desc">Poetry, written in quiet moments between the noise.</p>
 
 <div class="project-grid">
 
@@ -107,7 +107,7 @@ Who draft new routes with grit and care.
 Twinkling stars, they shine so bright,
 The core's ablaze though out of sight.
 
-Pause, take a look, and see what's clear —
+Pause, take a look, and see what's clear,
 Not all we crave will linger near,
 What truly matters will come to light,
 It's a new day that follows the darkest night.
@@ -117,7 +117,7 @@ New ones bloom within our mind,
 Measure not life by what's missed,
 But by the joys that your fate kissed.
 
-We win some, we lose some — so do they all say,
+We win some, we lose some, so do they all say,
 Live for what is, and worry not for what may!`
   },
   '9k-miles': {

@@ -33,6 +33,6 @@ A timeline of milestones, achievements, and updates.
   </li>
   <li class="news-item">
     <div class="news-date">August 2020</div>
-    <div class="news-text">🌟 Selected for the Google Research India AI Summer School — Computer Vision &amp; Machine Perception Track.</div>
+    <div class="news-text">🌟 Selected for the Google Research India AI Summer School (Computer Vision &amp; Machine Perception Track).</div>
   </li>
 </ul>
