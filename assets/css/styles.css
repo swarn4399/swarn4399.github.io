@@ -408,7 +408,7 @@ main {
 }
 .award-list li:last-child { border-bottom: none; }
 .award-list li::before {
-  content: '–';
+  content: '•';
   color: var(--text-muted);
   flex-shrink: 0;
 }
